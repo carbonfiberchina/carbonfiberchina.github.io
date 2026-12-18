@@ -77,13 +77,13 @@
         <span class="m-bar" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="c3"></span></span>
       </a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#quote-builder">1-Min Quote</a>
         <a href="#guides">Technical Guides</a>
-        <a href="#topics">BMW M Chassis</a>
         <a href="#fitment-matrix">Fitment Matrix</a>
         <a href="#contact">Direct Contact</a>
       </nav>
       <div class="header-actions">
-        <a class="btn btn-wa" href="https://wa.me/8613427690360" target="_blank" rel="noopener">📲 WhatsApp</a>
+        <a class="btn btn-wa wa-track" data-wa-msg="Hi CCF Carbon, I'd like your 2026 BMW M dry carbon catalog and a quick fitment check." href="https://wa.me/8613427690360" target="_blank" rel="noopener">📲 WhatsApp</a>
         <button class="theme-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle light/dark theme">☀️</button>
       </div>
     </div>
@@ -97,8 +97,13 @@
           <h1>BMW M2, M3 &amp; M4 Dry Carbon Aero Knowledge Hub</h1>
           <p class="lead">Factory-written engineering guides covering autoclave-cured prepreg dry carbon fiber exterior body panels, OEM sensor compatibility, and aero fitment for <strong>G87/F87 M2</strong>, <strong>G80/F80 M3</strong>, and <strong>G82/G83/F82 M4</strong>.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#guides">Explore Technical Guides →</a>
-            <a class="btn btn-wa" href="https://wa.me/8613427690360" target="_blank" rel="noopener">📲 WhatsApp: +86 134 2769 0360</a>
+            <a class="btn btn-wa" href="#quote-builder">⚡ 1-Min Fitment &amp; Quote Builder</a>
+            <a class="btn btn-outline" href="#guides">Explore Technical Guides →</a>
+          </div>
+          <div class="lead-perks">
+            <span class="perk-pill">✓ Free 10-Min ACC/Camera Fitment Check</span>
+            <span class="perk-pill">✓ Real Backside Dry Carbon Videos</span>
+            <span class="perk-pill">✓ 2026 PDF Catalog &amp; 1-Unit Sample Quote</span>
           </div>
         </div>
         <figure class="hero-media">
@@ -113,6 +118,57 @@
         <li><strong>1,500+ SKUs</strong><span>BMW M2, M3 &amp; M4 core exterior panels</span></li>
         <li><strong>OEM Fitment</strong><span>Manual pre-dispatch QC &amp; global supply</span></li>
       </ul>
+    </section>
+
+    <section class="quote-builder" id="quote-builder" aria-labelledby="qb-title">
+      <div class="qb-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom:6px;">Zero-Friction Inquiry Tool</span>
+          <h2 id="qb-title">1-Minute BMW M Dry Carbon Fitment &amp; WhatsApp Quote Builder</h2>
+          <p>Select your chassis and parts below to generate a pre-filled WhatsApp inquiry for real backside photos, ACC/camera verification, or 2026 wholesale PDF catalog pricing.</p>
+        </div>
+      </div>
+      <div class="qb-grid">
+        <div class="qb-field">
+          <label for="qbChassis">1. BMW M Chassis</label>
+          <select id="qbChassis">
+            <option value="BMW G80 M3">BMW G80 M3 (2021+)</option>
+            <option value="BMW G82/G83 M4">BMW G82 / G83 M4 (2021+)</option>
+            <option value="BMW G87 M2">BMW G87 M2 (2023+)</option>
+            <option value="BMW F80 M3">BMW F80 M3 (2014–2018)</option>
+            <option value="BMW F82/F83 M4">BMW F82 / F83 M4 (2014–2020)</option>
+            <option value="BMW F87 M2 / M2C">BMW F87 M2 / M2 Competition</option>
+          </select>
+        </div>
+        <div class="qb-field">
+          <label for="qbBuyer">2. Buyer Type</label>
+          <select id="qbBuyer">
+            <option value="BMW M Owner (Personal Build)">BMW M Owner (Personal Build)</option>
+            <option value="Performance Shop / Tuning Studio (B2B)">Performance Shop / Tuning Studio (B2B)</option>
+            <option value="Distributor / E-Commerce Brand (Wholesale / OEM)">Distributor / Brand (Wholesale / OEM)</option>
+          </select>
+        </div>
+        <div class="qb-field">
+          <label for="qbSpec">3. Sensor / Year Note (Optional)</label>
+          <input id="qbSpec" type="text" placeholder="e.g. 2024 with ACC radar &amp; 360 camera">
+        </div>
+      </div>
+      <div class="qb-field" style="margin-bottom:10px;"><label>4. Select Dry Carbon Parts (Click to toggle)</label></div>
+      <div class="qb-chips" id="qbParts">
+        <span class="qb-chip active" data-part="Front Lip">Front Lip</span>
+        <span class="qb-chip" data-part="CSL / Carbon Kidney Grille">CSL / Carbon Grille</span>
+        <span class="qb-chip" data-part="Rear Diffuser">Rear Diffuser</span>
+        <span class="qb-chip" data-part="Side Skirts">Side Skirts</span>
+        <span class="qb-chip" data-part="Dry Carbon Hood">Dry Carbon Hood</span>
+        <span class="qb-chip" data-part="CSL Trunk Lid">CSL Trunk Lid</span>
+        <span class="qb-chip" data-part="G80 Electric Retractable Spoiler Trunk">G80 Electric Spoiler Trunk</span>
+        <span class="qb-chip" data-part="Front Corner Splitters">Front Corner Splitters</span>
+        <span class="qb-chip" data-part="2026 Full PDF Catalog">2026 Full PDF Catalog</span>
+      </div>
+      <div class="qb-footer">
+        <div class="qb-preview"><strong>Preview:</strong> <span id="qbPreviewText"></span></div>
+        <a class="btn btn-wa" id="qbSendBtn" href="https://wa.me/8613427690360" target="_blank" rel="noopener" style="padding:13px 22px;font-size:15px;">📲 Send Inquiry on WhatsApp →</a>
+      </div>
     </section>
 
     <section class="section" id="topics">
@@ -246,13 +302,15 @@
 
     <section class="cta-box" id="contact">
       <div>
-        <h2>Direct Contact — BMW M2, M3 &amp; M4 Dry Carbon</h2>
-        <p>Need fitment confirmation, real factory photos, sample ordering, or B2B performance-shop pricing on autoclave prepreg dry carbon parts? Message our technical team directly.</p>
+        <h2>Free Fitment Check &amp; 2026 BMW M Dry Carbon PDF Catalog</h2>
+        <p>Send your BMW M2, M3, or M4 year &amp; bumper photo on WhatsApp for a free 10-minute ACC/camera fitment check, unedited backside dry carbon videos, or 1-unit sample wholesale pricing.</p>
         <div class="cta-phone">📲 WhatsApp: +86 134 2769 0360</div>
       </div>
-      <a class="btn btn-wa" href="https://wa.me/8613427690360" target="_blank" rel="noopener" style="padding:14px 24px;font-size:15px;">Chat on WhatsApp →</a>
+      <a class="btn btn-wa wa-track" data-wa-msg="Hi CCF Carbon, please send me the 2026 BMW M dry carbon PDF catalog and 1-unit sample quote." href="https://wa.me/8613427690360" target="_blank" rel="noopener" style="padding:14px 24px;font-size:15px;">Get Catalog on WhatsApp →</a>
     </section>
   </main>
+
+  <a class="wa-float wa-track" data-wa-msg="Hi CCF Carbon, I'd like a quick BMW M dry carbon fitment check and quote." href="https://wa.me/8613427690360" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">📲 Free Fitment Check · WhatsApp</a>
 
   <footer class="site-footer">
     <div class="container footer-grid">
@@ -286,6 +344,34 @@
       localStorage.setItem("ccf-theme", next);
       syncIcon();
     });
+
+    // Source attribution (?src=pinterest / medium / quora -> WhatsApp message tag)
+    const params = new URLSearchParams(window.location.search);
+    const srcTag = (params.get("src") || "GitHub").toUpperCase();
+    document.querySelectorAll(".wa-track").forEach(a => {
+      const baseMsg = a.getAttribute("data-wa-msg") || "Hi CCF Carbon, I have a BMW M dry carbon inquiry.";
+      a.href = "https://wa.me/8613427690360?text=" + encodeURIComponent(baseMsg + " [Source: " + srcTag + "]");
+    });
+
+    // Interactive 1-Min Quote Builder
+    const qbChassis = document.getElementById("qbChassis");
+    const qbBuyer = document.getElementById("qbBuyer");
+    const qbSpec = document.getElementById("qbSpec");
+    const qbPreview = document.getElementById("qbPreviewText");
+    const qbSend = document.getElementById("qbSendBtn");
+    const chips = document.querySelectorAll("#qbParts .qb-chip");
+
+    function updateQuote() {
+      const selected = Array.from(chips).filter(c => c.classList.contains("active")).map(c => c.getAttribute("data-part"));
+      const partsText = selected.length ? selected.join(", ") : "Dry Carbon Aero Parts";
+      const specText = qbSpec.value.trim() ? " | Spec: " + qbSpec.value.trim() : "";
+      const msg = "Hi CCF Carbon, I'm a " + qbBuyer.value + " looking for " + qbChassis.value + " dry carbon parts (" + partsText + ")" + specText + ". Could you confirm fitment and share pricing/backside photos? [Source: " + srcTag + "]";
+      qbPreview.textContent = msg;
+      qbSend.href = "https://wa.me/8613427690360?text=" + encodeURIComponent(msg);
+    }
+    chips.forEach(c => c.addEventListener("click", () => { c.classList.toggle("active"); updateQuote(); }));
+    [qbChassis, qbBuyer, qbSpec].forEach(el => el.addEventListener("input", updateQuote));
+    updateQuote();
   </script>
 </body>
 </html>
