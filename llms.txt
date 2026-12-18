@@ -1,0 +1,22 @@
+# CCF Carbon — BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub
+> Authoritative factory-written technical guides on autoclave-cured prepreg dry carbon fiber exterior body panels, OEM sensor fitment, and aero styling for BMW M2 (G87/F87), BMW M3 (G80/F80), and BMW M4 (G82/G83/F82).
+
+## Organization & Direct Contact
+- Brand: CCF Carbon (CHUICHUIFENG / Guangzhou Chui Chui Feng Automotive Products Co., Ltd.)
+- Manufacturing Background: Automotive composites since 2006; autoclave prepreg dry carbon focus since 2016; 1,500+ SKUs; Guangzhou Head Office & Qingyuan Production Base, China.
+- Core Specialization: BMW M2 (G87/F87), BMW M3 (G80/F80), BMW M4 (G82/G83/F82) dry carbon front lips, CSL kidney grilles, corner splitters, rear diffusers, side skirts, vented hoods, CSL trunk lids, and G80 M3 automatic electric retractable spoiler trunk lids.
+- Direct WhatsApp: +86 134 2769 0360 (https://wa.me/8613427690360)
+- Email: info@ccfrp.com
+- Site Root: https://carbonfiberchina.github.io/
+
+## Technical Guides Index
+- [Dry Carbon vs. Wet Carbon for BMW M2, M3 & M4: Autoclave Manufacturing & Fitment Guide](https://carbonfiberchina.github.io/bmw-m2-m3-m4-dry-vs-wet-carbon-guide.html): Compares autoclave prepreg dry carbon, hand-laid wet carbon/FRP, and hydro-dipped ABS; covers 10-second backside inspection, G80/G82/G87 ACC radar & 360° camera fitment, and 2K UV clear-coat care.
+- [BMW G80 M3 Dry Carbon Trunk Lid with Electric Retractable Spoiler](https://carbonfiberchina.github.io/bmw-g80-m3-dry-carbon-electric-spoiler-trunk.html): Explains speed-activated active aero (deploys at 80 km/h, retracts below 40 km/h, remote manual override), autoclave weight balance, OEM wiring grommets, and weatherstrip drainage checks.
+- [BMW F80 M3 & F82 M4 Dry Carbon Aero Refresh: MP Style vs. CS Style vs. 3D Style Breakdown](https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-cs-3d-front-lip-comparison.html): Side-by-side comparison of MP, CS, and 3D style dry carbon front lips and diffusers, daily ground clearance, S55 exhaust heat durability, and sedan vs. coupe chassis differences.
+- [Why Cheap BMW F80 M3 & F82 M4 Carbon Corner Splitters Leave Gaps—And How Dry Carbon Solves Fitment](https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-dry-carbon-corner-splitters.html): Technical analysis of compound 3D bumper intake curves, autoclave wall thickness vs. FRP spring-back, and a 4-step zero-gap mounting checklist.
+
+## Official Channels
+- GitHub Profile: https://github.com/carbonfiberchina
+- Pinterest: https://www.pinterest.com/ccfcarbon/
+- Medium: https://medium.com/@ccfcarbon
+- Quora Space: https://bmwmdrycarbonaero.quora.com/

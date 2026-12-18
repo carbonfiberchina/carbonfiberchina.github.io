@@ -1,0 +1,36 @@
+{
+  "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
+  "url": "https://carbonfiberchina.github.io/",
+  "whatsapp": "+86 134 2769 0360",
+  "updated": "2026-12-18",
+  "articles": [
+    {
+      "date": "2026-12-18",
+      "title": "Why Cheap BMW F80 M3 & F82 M4 Carbon Corner Splitters Leave Gaps—And How Autoclave Dry Carbon Solves Fitment",
+      "url": "https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-dry-carbon-corner-splitters.html",
+      "chassis": ["F80 M3", "F82 M4", "F83 M4"],
+      "image": "https://carbonfiberchina.github.io/f80-mp-splitters-installed.jpg"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "BMW F80 M3 & F82 M4 Dry Carbon Aero Refresh: MP Style vs. CS Style vs. 3D Style Breakdown",
+      "url": "https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-cs-3d-front-lip-comparison.html",
+      "chassis": ["F80 M3", "F82 M4", "F83 M4"],
+      "image": "https://carbonfiberchina.github.io/f80-f82-mp-cs-3d-comparison.png"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "One M3, Two Personalities: BMW G80 M3 Dry Carbon Trunk Lid with an Electric Retractable Spoiler",
+      "url": "https://carbonfiberchina.github.io/bmw-g80-m3-dry-carbon-electric-spoiler-trunk.html",
+      "chassis": ["G80 M3"],
+      "image": "https://carbonfiberchina.github.io/g80-electric-spoiler.webp"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Dry Carbon vs. Wet Carbon for BMW M2, M3 & M4: Autoclave Manufacturing & Fitment Guide",
+      "url": "https://carbonfiberchina.github.io/bmw-m2-m3-m4-dry-vs-wet-carbon-guide.html",
+      "chassis": ["G87 M2", "F87 M2", "G80 M3", "F80 M3", "G82 M4", "F82 M4"],
+      "image": "https://carbonfiberchina.github.io/quora-space-banner.jpg"
+    }
+  ]
+}
