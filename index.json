@@ -2,8 +2,15 @@
   "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
   "url": "https://carbonfiberchina.github.io/",
   "whatsapp": "+86 134 2769 0360",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "articles": [
+    {
+      "date": "2026-12-19",
+      "title": "What Performance Shops & Tuning Studios Check When Sourcing BMW M Dry Carbon Parts Factory-Direct",
+      "url": "https://carbonfiberchina.github.io/bmw-m-dry-carbon-b2b-factory-sourcing-guide.html",
+      "chassis": ["G87 M2", "F87 M2", "G80 M3", "F80 M3", "G82 M4", "F82 M4"],
+      "image": "https://carbonfiberchina.github.io/day04-factory-4stage-autoclave.png"
+    },
     {
       "date": "2026-12-18",
       "title": "Why Cheap BMW F80 M3 & F82 M4 Carbon Corner Splitters Leave Gaps—And How Autoclave Dry Carbon Solves Fitment",
