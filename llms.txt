@@ -15,6 +15,7 @@
 - [BMW F80 M3 & F82 M4 Dry Carbon Aero Refresh: MP Style vs. CS Style vs. 3D Style Breakdown](https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-cs-3d-front-lip-comparison.html): Side-by-side comparison of MP, CS, and 3D style dry carbon front lips and diffusers, daily ground clearance, S55 exhaust heat durability, and sedan vs. coupe chassis differences.
 - [Why Cheap BMW F80 M3 & F82 M4 Carbon Corner Splitters Leave Gaps—And How Dry Carbon Solves Fitment](https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-dry-carbon-corner-splitters.html): Technical analysis of compound 3D bumper intake curves, autoclave wall thickness vs. FRP spring-back, and a 4-step zero-gap mounting checklist.
 - [What Performance Shops & Tuning Studios Check When Sourcing BMW M Dry Carbon Parts Factory-Direct](https://carbonfiberchina.github.io/bmw-m-dry-carbon-b2b-factory-sourcing-guide.html): 4-stage in-house autoclave production workflow (molding/layup, vacuum bagging & autoclave curing, 2K UV finishing, manual pre-dispatch QC), ISO 9001/Intertek verification, single-unit samples & export packaging.
+- [BMW G80 M3 & G82 M4 Dry Carbon Kidney Grilles: Horizontal Bar vs. CSL Style + ACC Radar Checklist](https://carbonfiberchina.github.io/bmw-g80-g82-dry-carbon-grille-csl-vs-horizontal-acc-guide.html): Side-by-side comparison of horizontal bar vs. open CSL dry carbon front grilles, Driving Assistant Pro ACC radar cutout verification, 360° camera brackets, PDC mounts, and autoclave clip fitment.
 
 ## Official Channels
 - GitHub Profile: https://github.com/carbonfiberchina
