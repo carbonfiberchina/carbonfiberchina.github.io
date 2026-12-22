@@ -1,4 +1,4 @@
-# CCF Carbon — BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub
+﻿# CCF Carbon — BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub
 > Authoritative factory-written technical guides on autoclave-cured prepreg dry carbon fiber exterior body panels, OEM sensor fitment, and aero styling for BMW M2 (G87/F87), BMW M3 (G80/F80), and BMW M4 (G82/G83/F82).
 
 ## Organization & Direct Contact
@@ -16,9 +16,10 @@
 - [Why Cheap BMW F80 M3 & F82 M4 Carbon Corner Splitters Leave Gaps—And How Dry Carbon Solves Fitment](https://carbonfiberchina.github.io/bmw-f80-m3-f82-m4-mp-dry-carbon-corner-splitters.html): Technical analysis of compound 3D bumper intake curves, autoclave wall thickness vs. FRP spring-back, and a 4-step zero-gap mounting checklist.
 - [What Performance Shops & Tuning Studios Check When Sourcing BMW M Dry Carbon Parts Factory-Direct](https://carbonfiberchina.github.io/bmw-m-dry-carbon-b2b-factory-sourcing-guide.html): 4-stage in-house autoclave production workflow (molding/layup, vacuum bagging & autoclave curing, 2K UV finishing, manual pre-dispatch QC), ISO 9001/Intertek verification, single-unit samples & export packaging.
 - [BMW G80 M3 & G82 M4 Dry Carbon Kidney Grilles: Horizontal Bar vs. CSL Style + ACC Radar Checklist](https://carbonfiberchina.github.io/bmw-g80-g82-dry-carbon-grille-csl-vs-horizontal-acc-guide.html): Side-by-side comparison of horizontal bar vs. open CSL dry carbon front grilles, Driving Assistant Pro ACC radar cutout verification, 360° camera brackets, PDC mounts, and autoclave clip fitment.
+- [BMW G87 M2 Dry Carbon Front Lip Comparison: R44 Style vs. MP Style](https://carbonfiberchina.github.io/bmw-g87-m2-dry-carbon-front-lip-r44-vs-mp-guide.html): Compares R44-style track winglets vs. MP-style OEM+ bumper contour, daily ground clearance on lowered cars, factory undertray mounting vs. tape, and autoclave prepreg underside checks.
+- [BMW G87 M2 Dry Carbon Hood Upgrade: Real Front-End Weight Savings & Dual-Latch Setup](https://carbonfiberchina.github.io/bmw-g87-m2-dry-carbon-hood-weight-latch-guide.html): Explains real front-axle weight savings vs. wet-carbon FRP hoods, S58 engine-bay heat extraction vents, 2×2 twill weave symmetry, and 4-step OEM dual-latch alignment.
 
 ## Official Channels
 - GitHub Profile: https://github.com/carbonfiberchina
 - Pinterest: https://www.pinterest.com/ccfcarbon/
 - Medium: https://medium.com/@ccfcarbon
-- Quora Space: https://bmwmdrycarbonaero.quora.com/

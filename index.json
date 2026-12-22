@@ -2,8 +2,22 @@
   "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
   "url": "https://carbonfiberchina.github.io/",
   "whatsapp": "+86 134 2769 0360",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "articles": [
+    {
+      "date": "2026-12-22",
+      "title": "BMW G87 M2 Dry Carbon Hood Upgrade: Real Front-End Weight Savings & Dual-Latch Setup",
+      "url": "https://carbonfiberchina.github.io/bmw-g87-m2-dry-carbon-hood-weight-latch-guide.html",
+      "chassis": ["G87 M2"],
+      "image": "https://carbonfiberchina.github.io/day06-g87-hood-hero-16x9.png"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "BMW G87 M2 Dry Carbon Front Lip Comparison: R44 Style vs. MP Style",
+      "url": "https://carbonfiberchina.github.io/bmw-g87-m2-dry-carbon-front-lip-r44-vs-mp-guide.html",
+      "chassis": ["G87 M2"],
+      "image": "https://carbonfiberchina.github.io/day06-g87-lip-hero-16x9.png"
+    },
     {
       "date": "2026-12-21",
       "title": "BMW G80 M3 & G82 M4 Dry Carbon Kidney Grilles: Horizontal Bar vs. CSL Style + ACC Radar Checklist",
