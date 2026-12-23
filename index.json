@@ -2,8 +2,22 @@
   "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
   "url": "https://carbonfiberchina.github.io/",
   "whatsapp": "+86 134 2769 0360",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "articles": [
+    {
+      "date": "2026-12-23",
+      "title": "Why Carbon Fiber Turns Yellow (And How 2K UV Clear Coat Keeps BMW M Panels Glossy)",
+      "url": "https://carbonfiberchina.github.io/why-carbon-fiber-yellows-2k-uv-clear-coat-bmw-m.html",
+      "chassis": ["G87 M2", "F87 M2", "G80 M3", "F80 M3", "G82 M4", "F82 M4"],
+      "image": "https://carbonfiberchina.github.io/day07-uv-coat-hero-16x9.png"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "How to Verify True Autoclave Dry Carbon in 10 Seconds: Front Weave vs. Backside Structure",
+      "url": "https://carbonfiberchina.github.io/how-to-verify-true-autoclave-dry-carbon-bmw-m.html",
+      "chassis": ["G87 M2", "F87 M2", "G80 M3", "F80 M3", "G82 M4", "F82 M4"],
+      "image": "https://carbonfiberchina.github.io/day07-csl-trunk-hero-16x9.png"
+    },
     {
       "date": "2026-12-22",
       "title": "BMW G87 M2 Dry Carbon Hood Upgrade: Real Front-End Weight Savings & Dual-Latch Setup",
