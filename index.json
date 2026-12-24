@@ -2,8 +2,22 @@
   "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
   "url": "https://carbonfiberchina.github.io/",
   "whatsapp": "+86 134 2769 0360",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "articles": [
+    {
+      "date": "2026-12-24",
+      "title": "Tape vs. Factory Screws & OEM Clips: Installing BMW M Dry Carbon Parts Without Bumper Damage",
+      "url": "https://carbonfiberchina.github.io/bmw-m-dry-carbon-installation-clips-vs-tape-guide.html",
+      "chassis": ["G87 M2", "F87 M2", "G80 M3", "F80 M3", "G82 M4", "F82 M4"],
+      "image": "https://carbonfiberchina.github.io/day08-clips-vs-tape-hero-16x9.png"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "BMW G80/G82/G83 MP-Style Dry Carbon Side Skirts Guide: Rocker Protection & Zero-Gap Fitment",
+      "url": "https://carbonfiberchina.github.io/bmw-g80-g82-dry-carbon-side-skirts-fitment-guide.html",
+      "chassis": ["G80 M3", "G82 M4", "G83 M4"],
+      "image": "https://carbonfiberchina.github.io/day08-g80-skirts-hero-16x9.png"
+    },
     {
       "date": "2026-12-23",
       "title": "Why Carbon Fiber Turns Yellow (And How 2K UV Clear Coat Keeps BMW M Panels Glossy)",
