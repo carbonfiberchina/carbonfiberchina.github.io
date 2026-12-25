@@ -2,8 +2,22 @@
   "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
   "url": "https://carbonfiberchina.github.io/",
   "whatsapp": "+86 134 2769 0360",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "articles": [
+    {
+      "date": "2026-12-25",
+      "title": "OG F87 M2 (N55) vs. M2 Competition (S55): Carbon Fiber Bumper & Grille Fitment Differences",
+      "url": "https://carbonfiberchina.github.io/bmw-f87-m2-vs-m2-competition-carbon-fitment-guide.html",
+      "chassis": ["F87 M2", "F87 M2 Competition"],
+      "image": "https://carbonfiberchina.github.io/day09-f87-n55-vs-s55-hero-16x9.png"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "BMW F87 M2 & M2 Competition Dry Carbon Front Lip: MTC Style vs. MP Style",
+      "url": "https://carbonfiberchina.github.io/bmw-f87-m2-dry-carbon-mtc-vs-mp-fitment-guide.html",
+      "chassis": ["F87 M2", "F87 M2 Competition"],
+      "image": "https://carbonfiberchina.github.io/day09-f87-lip-hero-16x9.png"
+    },
     {
       "date": "2026-12-24",
       "title": "Tape vs. Factory Screws & OEM Clips: Installing BMW M Dry Carbon Parts Without Bumper Damage",
