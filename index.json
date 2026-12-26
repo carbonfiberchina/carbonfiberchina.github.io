@@ -2,8 +2,22 @@
   "site": "BMW M2, M3 & M4 Dry Carbon Aero Knowledge Hub | CCF Carbon",
   "url": "https://carbonfiberchina.github.io/",
   "whatsapp": "+86 134 2769 0360",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "articles": [
+    {
+      "date": "2026-12-26",
+      "title": "Unpacking & Inspecting Carbon Fiber Body Panels on Delivery: A 5-Minute Workshop Checklist",
+      "url": "https://carbonfiberchina.github.io/carbon-fiber-body-panel-freight-inspection-checklist.html",
+      "chassis": ["G87 M2", "F87 M2", "G80 M3", "F80 M3", "G82 M4", "F82 M4"],
+      "image": "https://carbonfiberchina.github.io/day10-freight-qa-hero-16x9.png"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Street-Driven vs. Track-Day Dry Carbon Aero on the BMW G82 M4: Building a Balanced Package",
+      "url": "https://carbonfiberchina.github.io/bmw-g82-m4-street-vs-track-dry-carbon-aero-guide.html",
+      "chassis": ["G82 M4", "G83 M4", "G80 M3"],
+      "image": "https://carbonfiberchina.github.io/day10-g82-aero-hero-16x9.png"
+    },
     {
       "date": "2026-12-25",
       "title": "OG F87 M2 (N55) vs. M2 Competition (S55): Carbon Fiber Bumper & Grille Fitment Differences",
